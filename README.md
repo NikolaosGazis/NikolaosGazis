@@ -10,7 +10,7 @@
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Link"/>
     </a>
     <a href="" target="_blank"><img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-    <a href="https://leetcode.com/u/aiD4EJze22/" target="_blank">
+    <a href="https://leetcode.com/u/NikolaosGazis/" target="_blank">
       <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Link"/>
     </a>
     <a href="mailto:nikolaosgazis3008@gmail.com" target="_blank" rel="noopener noreferrer">
