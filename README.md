@@ -6,18 +6,10 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/nikolaos-gazis-b258b5263/" target="_blank">
-      <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-    <a href="" target="_blank">
-      <img alt="Website" src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=firefoxbrowser&logoColor=white"/>
-    </a>
-    <a href="https://leetcode.com/u/NikolaosGazis/" target="_blank">
-      <img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-    </a>
-    <a href="mailto:nikolaosgazis3008@gmail.com">
-      <img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-    </a>
+    <a href="https://www.linkedin.com/in/nikolaos-gazis-b258b5263/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+    <a href="https://nikolaos-gazis.netlify.app/" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-black?style=for-the-badge&logo=firefoxbrowser&logoColor=white"/></a>
+    <a href="https://leetcode.com/u/NikolaosGazis/" target="_blank"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
+    <a href="mailto:nikolaosgazis3008@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   </p>
 </div>
 
